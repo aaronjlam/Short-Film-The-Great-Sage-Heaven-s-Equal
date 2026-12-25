@@ -1,4 +1,4 @@
-# The Great Sage, Heaven’s Equal: script and CapCut guide
+# The Great Sage, Heaven’s Equal - Script
 
 22 Dec 2026 · @Aaron
 
